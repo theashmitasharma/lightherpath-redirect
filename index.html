@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Light Her Path has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://light-her-path.org/">
+<meta http-equiv="refresh" content="0; url=https://light-her-path.org/">
+<script>
+  // Send visitors to the same page on light-her-path.org.
+  // Old Wix page addresses are matched to their new pages.
+  (function () {
+    var map = {
+      '/about': 'about.html',
+      '/copy-of-about': 'team.html',
+      '/copy-of-about-1': 'get-involved.html',
+      '/copy-of-about-2': 'reach.html',
+      '/copy-of-our-reach': 'donate.html',
+      '/donate': 'donate.html',
+      '/blog': 'news.html'
+    };
+    var p = location.pathname.replace(/\/+$/, '').toLowerCase();
+    var target = map[p];
+    if (!target && /\.html$/.test(p)) target = p.slice(1);
+    if (!target && p.indexOf('/post/') === 0) target = 'news.html';
+    location.replace('https://light-her-path.org/' + (target || ''));
+  })();
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#F4EDE3;color:#2A2A2A;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#8E4F56;font-weight:700}</style>
+</head>
+<body>
+  <p>Light Her Path has a new home.<br><a href="https://light-her-path.org/">Go to light-her-path.org →</a></p>
+</body>
+</html>
